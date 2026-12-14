@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="14" styleClass="halaman" xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.foodiemart.controller.ProdukController">
+    <HBox alignment="CENTER_LEFT" spacing="10">
+        <Label text="Manajemen Produk" styleClass="judul"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button text="+ Tambah produk" styleClass="utama" onAction="#tambahBaru"/>
+    </HBox>
+    <HBox spacing="16" VBox.vgrow="ALWAYS">
+        <VBox spacing="10" HBox.hgrow="ALWAYS">
+            <HBox spacing="10">
+                <TextField fx:id="cari" promptText="Cari nama produk" HBox.hgrow="ALWAYS"/>
+                <ComboBox fx:id="filterKategori"/>
+            </HBox>
+            <TableView fx:id="tabel" VBox.vgrow="ALWAYS">
+                <columns>
+                    <TableColumn fx:id="kolNama" text="Nama produk" prefWidth="230"/>
+                    <TableColumn fx:id="kolKategori" text="Kategori" prefWidth="110"/>
+                    <TableColumn fx:id="kolHarga" text="Harga" prefWidth="110"/>
+                    <TableColumn fx:id="kolStok" text="Stok" prefWidth="80"/>
+                </columns>
+            </TableView>
+        </VBox>
+        <ScrollPane fitToWidth="true" prefWidth="330" minWidth="330">
+            <VBox spacing="6" styleClass="kartu, form">
+                <Label fx:id="judulForm" text="Tambah Produk" styleClass="subjudul"/>
+                <Label text="Nama produk"/><TextField fx:id="nama"/>
+                <Label text="Kategori"/><ComboBox fx:id="kategori" maxWidth="Infinity"/>
+                <Label text="Harga (Rp)"/><TextField fx:id="harga"/>
+                <Label text="Stok"/><TextField fx:id="stok"/>
+                <Label text="Deskripsi"/><TextArea fx:id="deskripsi" prefRowCount="3" wrapText="true"/>
+                <Label text="Foto produk"/>
+                <Label fx:id="namaFoto" styleClass="redup" wrapText="true"/>
+                <Button text="Pilih foto" styleClass="sekunder" onAction="#pilihFoto"/>
+                <HBox spacing="8">
+                    <Button text="Simpan" styleClass="utama" onAction="#simpan"/>
+                    <Button text="Batal" styleClass="sekunder" onAction="#tambahBaru"/>
+                    <Button text="Hapus" styleClass="sekunder" onAction="#hapus"/>
+                </HBox>
+            </VBox>
+        </ScrollPane>
+    </HBox>
+</VBox>

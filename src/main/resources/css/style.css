@@ -1,0 +1,83 @@
+/* Tema: hijau zamrud + mangga */
+.root {
+    -fx-font-family: "Segoe UI", "System"; -fx-font-size: 14px;
+    -fx-base: #ffffff; -fx-background: #f3f7f5; -fx-accent: #0e8a6d; -fx-focus-color: #0e8a6d;
+    -fx-faint-focus-color: transparent; -fx-text-background-color: #16302b;
+}
+.scroll-pane, .scroll-pane > .viewport { -fx-background-color: transparent; }
+.halaman { -fx-padding: 26; }
+.judul { -fx-font-size: 26px; -fx-font-weight: bold; }
+.subjudul { -fx-font-size: 17px; -fx-font-weight: bold; }
+.tebal { -fx-font-weight: bold; }
+.redup { -fx-text-fill: #6c817b; -fx-font-size: 12px; }
+.harga { -fx-font-size: 17px; -fx-font-weight: bold; -fx-text-fill: #0b6b54; }
+.total { -fx-font-size: 23px; -fx-font-weight: bold; -fx-text-fill: #0b6b54; }
+
+.kartu { -fx-background-color: white; -fx-background-radius: 18; -fx-effect: dropshadow(gaussian, rgba(11,46,40,0.09), 16, 0, 0, 4); }
+.kartu-login { -fx-padding: 28; }
+.info { -fx-background-color: #fff0cf; -fx-text-fill: #7a5200; -fx-padding: 9 16; -fx-background-radius: 20; }
+
+.text-field, .password-field, .text-area, .combo-box, .spinner, .date-picker {
+    -fx-background-radius: 12; -fx-border-radius: 12; -fx-border-color: #d3e0dc;
+}
+.text-field, .password-field { -fx-background-color: white; -fx-padding: 9 12; }
+.spinner .text-field, .date-picker .text-field { -fx-border-color: transparent; -fx-padding: 6 10; }
+.text-area .content { -fx-background-radius: 12; }
+
+.utama, .sekunder, .chip, .chip-aktif, .nav { -fx-background-radius: 22; -fx-border-radius: 22; -fx-padding: 9 18; -fx-cursor: hand; }
+.utama { -fx-background-color: #0e8a6d; -fx-text-fill: white; -fx-font-weight: bold; }
+.utama:hover { -fx-background-color: #0b6b54; }
+.sekunder { -fx-background-color: white; -fx-border-color: #bcd1cb; }
+.sekunder:hover { -fx-background-color: #e8f3ef; }
+.tautan { -fx-background-color: transparent; -fx-text-fill: #0e8a6d; -fx-font-weight: bold; -fx-cursor: hand; -fx-padding: 4 0; }
+.chip { -fx-background-color: white; -fx-border-color: #d3e0dc; }
+.chip-aktif { -fx-background-color: #ffb547; -fx-text-fill: #3b2600; -fx-font-weight: bold; }
+
+.navbar { -fx-background-color: white; -fx-padding: 14 26; -fx-effect: dropshadow(gaussian, rgba(11,46,40,0.08), 10, 0, 0, 2); }
+.logo { -fx-font-size: 21px; -fx-font-weight: bold; -fx-text-fill: #0b6b54; }
+.nav { -fx-background-color: transparent; }
+.nav-aktif { -fx-background-color: #dff2ec; -fx-text-fill: #0b6b54; -fx-font-weight: bold; }
+
+.sidebar { -fx-background-color: #0b2e28; -fx-padding: 20 14; }
+.logo-putih { -fx-text-fill: white; -fx-font-size: 21px; -fx-font-weight: bold; -fx-padding: 0 0 14 6; }
+.menu { -fx-background-color: transparent; -fx-text-fill: #cfe5df; -fx-alignment: center-left; -fx-padding: 10 16; -fx-background-radius: 22; -fx-cursor: hand; }
+.menu:hover { -fx-background-color: #17463d; }
+.menu-aktif, .menu-aktif:hover { -fx-background-color: #ffb547; -fx-text-fill: #3b2600; -fx-font-weight: bold; }
+
+.latar-gelap { -fx-background-color: linear-gradient(to bottom right, #0b2e28, #0e7c63); }
+.panel-samping { -fx-padding: 40; }
+.merek { -fx-text-fill: #ffb547; -fx-font-size: 24px; -fx-font-weight: bold; }
+.slogan { -fx-text-fill: white; -fx-font-size: 32px; -fx-font-weight: bold; }
+.teks-terang { -fx-text-fill: #cfe5df; -fx-font-size: 15px; }
+.baris-peran { -fx-padding: 26 0 0 0; }
+.kartu-peran { -fx-background-color: white; -fx-background-radius: 28; -fx-cursor: hand; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.28), 24, 0, 0, 8); }
+.kartu-peran:hover, .kartu-peran:focused { -fx-background-color: #fff6e3; -fx-translate-y: -6; }
+
+.segmen { -fx-background-color: #e8f1ee; -fx-background-radius: 24; -fx-padding: 4; }
+.segmen .button { -fx-background-color: transparent; -fx-background-radius: 20; -fx-padding: 8; -fx-cursor: hand; }
+.segmen .segmen-aktif { -fx-background-color: white; -fx-font-weight: bold; }
+
+.foto { -fx-background-radius: 14; }
+.foto-makanan { -fx-background-color: #ffe8dd; }
+.foto-minuman { -fx-background-color: #ddeeff; }
+.foto-snack { -fx-background-color: #fff2c9; }
+.foto-dessert { -fx-background-color: #fde2ee; }
+.foto-lain { -fx-background-color: #e9ecef; }
+.badge-hijau { -fx-background-color: #dff2ec; -fx-text-fill: #0b6b54; -fx-padding: 3 11; -fx-background-radius: 12; }
+.badge-kuning { -fx-background-color: #fff0cf; -fx-text-fill: #7a5200; -fx-padding: 3 11; -fx-background-radius: 12; }
+.badge-merah { -fx-background-color: #ffe1dd; -fx-text-fill: #a32315; }
+.tahap { -fx-padding: 6 8; -fx-text-fill: #6c817b; -fx-border-color: #dbe6e3; -fx-border-width: 4 0 0 0; }
+.tahap-lewat { -fx-border-color: #0e8a6d; -fx-text-fill: #16302b; -fx-font-weight: bold; }
+
+.table-view { -fx-background-color: white; -fx-background-radius: 14; -fx-padding: 6; -fx-effect: dropshadow(gaussian, rgba(11,46,40,0.08), 12, 0, 0, 3); }
+.table-view .column-header-background, .table-view .column-header, .table-view .filler { -fx-background-color: #e8f3ef; }
+.table-row-cell { -fx-cell-size: 34px; }
+.table-row-cell:selected { -fx-background-color: #0e8a6d; }
+.chart { -fx-background-color: white; -fx-background-radius: 18; -fx-padding: 12; }
+.default-color0.chart-bar { -fx-bar-fill: #0e8a6d; -fx-background-radius: 8 8 0 0; }
+
+.tirai { -fx-background-color: rgba(8,32,28,0.55); }
+.popup { -fx-background-color: white; -fx-background-radius: 30; -fx-padding: 28 30; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 30, 0, 0, 10); }
+.popup-judul { -fx-font-size: 21px; -fx-font-weight: bold; -fx-text-alignment: center; }
+.popup-isi { -fx-text-fill: #4d635d; -fx-text-alignment: center; }
+.toast { -fx-background-color: #0b2e28; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 30; -fx-padding: 10 20 10 12; }

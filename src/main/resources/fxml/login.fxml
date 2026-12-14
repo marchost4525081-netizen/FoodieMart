@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<HBox xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.foodiemart.controller.LoginController">
+    <VBox spacing="22" alignment="CENTER" styleClass="latar-gelap, panel-samping" prefWidth="520" minWidth="380">
+        <Label text="FoodieMart" styleClass="merek"/>
+        <StackPane fx:id="gambar"/>
+        <Label text="Lapar? Yuk, pilih jajananmu." wrapText="true" textAlignment="CENTER" styleClass="slogan"/>
+    </VBox>
+
+    <ScrollPane fitToWidth="true" fitToHeight="true" HBox.hgrow="ALWAYS">
+        <StackPane>
+            <padding><Insets top="24" right="40" bottom="24" left="40"/></padding>
+            <VBox spacing="14" maxWidth="440" maxHeight="-Infinity" styleClass="kartu, kartu-login">
+                <Label text="Selamat datang" styleClass="judul"/>
+                <HBox styleClass="segmen">
+                    <Button fx:id="btnMasuk" text="Masuk" maxWidth="Infinity" HBox.hgrow="ALWAYS" onAction="#keMasuk"/>
+                    <Button fx:id="btnDaftar" text="Daftar" maxWidth="Infinity" HBox.hgrow="ALWAYS" onAction="#keDaftar"/>
+                </HBox>
+                <VBox fx:id="formMasuk" spacing="8">
+                    <Label text="Username"/>
+                    <TextField fx:id="username" promptText="Masukkan username" onAction="#masuk"/>
+                    <Label text="Password"/>
+                    <PasswordField fx:id="password" promptText="Masukkan password" onAction="#masuk"/>
+                    <Button text="Masuk" styleClass="utama" maxWidth="Infinity" onAction="#masuk"/>
+                </VBox>
+                <VBox fx:id="formDaftar" spacing="6">
+                    <Label text="Username"/><TextField fx:id="regUsername"/>
+                    <Label text="Password (min. 6 karakter)"/><PasswordField fx:id="regPassword"/>
+                    <Label text="Nama lengkap"/><TextField fx:id="regNama"/>
+                    <Label text="Email"/><TextField fx:id="regEmail"/>
+                    <Label text="Telepon"/><TextField fx:id="regTelepon"/>
+                    <Label text="Alamat"/><TextArea fx:id="regAlamat" prefRowCount="2" wrapText="true"/>
+                    <Button text="Daftar" styleClass="utama" maxWidth="Infinity" onAction="#daftar"/>
+                </VBox>
+            </VBox>
+        </StackPane>
+    </ScrollPane>
+</HBox>

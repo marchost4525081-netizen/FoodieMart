@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.foodiemart.controller.AdminController">
+    <left>
+        <VBox fx:id="menu" spacing="6" styleClass="sidebar" prefWidth="210">
+            <Label text="FoodieMart&#10;Panel Admin" styleClass="logo-putih"/>
+            <Button text="Dashboard" userData="dashboard" styleClass="menu" maxWidth="Infinity" onAction="#pilih"/>
+            <Button text="Produk" userData="produk" styleClass="menu" maxWidth="Infinity" onAction="#pilih"/>
+            <Button text="Kategori" userData="kategori" styleClass="menu" maxWidth="Infinity" onAction="#pilih"/>
+            <Button text="Stok" userData="stok" styleClass="menu" maxWidth="Infinity" onAction="#pilih"/>
+            <Button text="Pelanggan" userData="pelanggan" styleClass="menu" maxWidth="Infinity" onAction="#pilih"/>
+            <Button text="Pesanan" userData="pesanan" styleClass="menu" maxWidth="Infinity" onAction="#pilih"/>
+            <Button text="Pembayaran" userData="pembayaran" styleClass="menu" maxWidth="Infinity" onAction="#pilih"/>
+            <Button text="Laporan Penjualan" userData="laporan" styleClass="menu" maxWidth="Infinity" onAction="#pilih"/>
+            <Region VBox.vgrow="ALWAYS"/>
+            <Button text="Keluar" styleClass="menu" maxWidth="Infinity" onAction="#logout"/>
+        </VBox>
+    </left>
+    <center>
+        <StackPane fx:id="konten"/>
+    </center>
+</BorderPane>

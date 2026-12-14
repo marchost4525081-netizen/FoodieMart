@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.foodiemart.controller.PelangganController">
+    <top>
+        <HBox spacing="10" alignment="CENTER_LEFT" styleClass="navbar">
+            <Label text="FoodieMart" styleClass="logo"/>
+            <TextField fx:id="cari" promptText="Cari makanan atau minuman" HBox.hgrow="ALWAYS"/>
+            <Button fx:id="btnKatalog" text="Katalog" styleClass="nav" onAction="#bukaKatalog"/>
+            <Button fx:id="btnKeranjang" text="Keranjang (0)" styleClass="nav" onAction="#bukaKeranjang" minWidth="-Infinity"/>
+            <Button fx:id="btnRiwayat" text="Riwayat" styleClass="nav" onAction="#bukaRiwayat"/>
+            <Button fx:id="btnProfil" text="Profil" styleClass="nav" onAction="#bukaProfil"/>
+            <Button text="Keluar" styleClass="sekunder" onAction="#logout" minWidth="-Infinity"/>
+        </HBox>
+    </top>
+    <center>
+        <ScrollPane fx:id="konten" fitToWidth="true"/>
+    </center>
+</BorderPane>
